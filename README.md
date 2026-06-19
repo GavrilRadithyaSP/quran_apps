@@ -10,6 +10,4 @@ A modern Quran application built with Flutter.
 - Hijri Calendar
 - Location-Based Services
 
-## Demo
-
-![Demo](https://drive.google.com/file/d/1BIMd4Kfup_mDO33dKGwGGvvdVCEdeSaZ/view?usp=sharing)
+[Video Demo](https://drive.google.com/file/d/1BIMd4Kfup_mDO33dKGwGGvvdVCEdeSaZ/view?usp=sharing)
